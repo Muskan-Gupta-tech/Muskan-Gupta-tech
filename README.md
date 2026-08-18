@@ -2,11 +2,9 @@
 
 <h3 align="center">Aspiring Software Engineer | Java Developer | Backend Developer | AI/ML & Data Science</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Muskan-Gupta-tech&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-</p>
 
----
+
+--
 
 ## 👩‍💻 About Me
 
@@ -21,7 +19,7 @@
 * 🚀 Building projects to strengthen my software engineering skills
 * 🎯 Currently looking for Software Engineering / Java / Backend opportunities
 
----
+--
 
 ## 🛠️ Languages & Technologies
 
@@ -29,7 +27,7 @@
   <img src="https://skillicons.dev/icons?i=java,spring,python,c,html,css,js,react,nodejs,mysql,git,github,vscode" />
 </p>
 
----
+--
 
 ## 💡 Areas of Interest
 
@@ -46,7 +44,7 @@ Software Engineering
         └── Data Science
 ```
 
----
+--
 
 ## 📚 Currently Learning
 
@@ -58,7 +56,7 @@ Software Engineering
 * 📊 Data Science & Data Analytics
 * ⚛️ React for Full Stack Development
 
----
+--
 
 ## 📊 GitHub Stats
 
@@ -70,7 +68,7 @@ Software Engineering
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Muskan-Gupta-tech&theme=tokyonight&hide_border=true" />
 </p>
 
----
+--
 
 ## 🤝 Connect With Me
 
